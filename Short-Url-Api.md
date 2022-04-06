@@ -1,7 +1,4 @@
-Welcome to the short-url wiki!
-
-## 提供接口
-
+## 生成短链接
 ### 请求说明
 
 > 请求方式：POST
